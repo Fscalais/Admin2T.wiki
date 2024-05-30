@@ -9,7 +9,12 @@ Nous avons commencer par stopper tout les services et tout les containers.
 
 ![image](https://github.com/Fscalais/Admin2T/assets/127421223/d40e0eab-25af-4246-a2a9-88929403a074)
 
-Sauf que la page nginx était toujours accessible donc un nginx était toujours up mais on ne savait pas ou.
+Sauf que la page nginx était toujours accessible donc un nginx était toujours up mais on ne savait pas ou. On s'est dit que c'était peut être sur l'autre vps que le nginx tournait et on s'est rendu compte que on n'y avait plus accès sauf qu'il était toujours up vu qu'on pouvait le ping. 
+
+![image](https://github.com/Fscalais/Admin2T/assets/127421223/ee9c1466-4128-42ce-b541-c78ab70d7c8d)
+![image](https://github.com/Fscalais/Admin2T/assets/127421223/21c25567-6689-4386-9a0f-9e33d0817b37)
+
+
 ![image](https://github.com/Fscalais/Admin2T/assets/127421223/35898d47-bcaf-4be3-aa0b-f4fce8cd9f34)
 
 Ce qui nous empêchait de relancer un nginx vu que un était déjà lancer. 
